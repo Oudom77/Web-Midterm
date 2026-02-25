@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="midterm.css">
+    <title>Login Page</title>
+</head>
+<body>
+    <nav aria-label="Main">
+        <ul id="nav-ul">
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Nurse</a></li>
+            <li><a href="#">Admin</a></li>
+            <li><a href="#">Error</a></li>
+            <li><a href="#">Landing</a></li>
+        </ul>
+    </nav>
+
+    <div>
+
+        <h3>Login Form</h3>
+
+        <section class="card">
+            <form action="#" method="#" class="form">
+
+            <label class="label" for="username">Username or email address</label>
+            <br>
+            <input class="input" type="text" id="username" name="username" />
+
+            <div class="row-between">
+                <label class="label" for="password">Password</label>
+                <a class="link" href="#">Forgot password?</a>
+            </div>
+
+            <input class="input" type="password" id="password" name="password" />
+            <br>
+            <button class="btn" onclick="checkPassword()">Sign in</button>
+            <p id="warning">Note: Password must be over 8 characters long and contain one number and special characters</p>
+
+            </form>
+        </section>
+
+        <div class="row-between">
+               <br>
+               <br>
+        </div>
+
+        <hr><br><br>
+    
+        <div class="menu-grid">
+            <div class="card-4">
+                <h3>Patient Alerts</h3>
+                <p>Number of patient needing urgent care</p>
+            </div>
+
+            <div class="card-4">
+                <h3>Bed Availibility</h3>
+                <p>Shows how many beds are currently available</p>
+            </div>
+
+            <div class="card-4">
+                <h3>Medicine Order</h3>
+                <p>Shows the count of prescriptions waiting to be filled</p>
+            </div>
+
+            <div class="card-4">
+                <h3>Database Status</h3>
+                <p>Shows the last time the system backed up its data</p>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="midterm.js"></script>
+</html>
